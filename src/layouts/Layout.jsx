@@ -11,7 +11,7 @@ function Layout() {
                 </nav>
             </header>
             <Outlet/>
-            <footer style={{marginTop:32, opacity:.6}}>ⓒ {new Date().getFullYear()} Mini Board</footer>
+            <footer style={{marginTop:32, opacity:.6}}>진범용 뚱뚱함</footer>
         </div>
     );
 }
